@@ -6,17 +6,20 @@ slug: "volcano"
 name: "Volcano"
 description: "A Kubernetes native system for high-performance workloads"
 type: "project"
-project_lead: "k82cn" # TODO: AUTO-DETECTED — please verify
-slack_channels: # TODO: AUTO-DETECTED — please verify the channel(s) below
+project_lead: "kevin-wangzefeng"
+slack_channels:
   - name: "#volcano"
     primary: true
 
 maturity_log:
-  - phase: "incubating"
+  - phase: "sandbox"
     date: "2020-04-09T00:00:00Z"
-    issue: "https://github.com/cncf/toc/pull/712" # TODO: AUTO-DETECTED — please verify
+    issue: "https://github.com/cncf/toc/pull/318"
+  - phase: "incubating"
+    date: "2022-03-21T00:00:00Z"
+    issue: "https://github.com/cncf/toc/pull/712"
 
-repositories: # TODO: AUTO-DETECTED primary — please verify
+repositories:
   - url: "https://github.com/volcano-sh/volcano"
     primary: true
     # tags: [core, sig-apps] # Optional
@@ -49,16 +52,16 @@ security:
 
 governance:
   contributing:
-    path: "https://github.com/volcano-sh/volcano/blob/master/contributing.md"
+    path: "https://github.com/volcano-sh/volcano/blob/master/CONTRIBUTING.md"
   code_of_conduct:
-    path: "https://github.com/volcano-sh/volcano/blob/master/code_of_conduct.md"
+    path: "https://github.com/volcano-sh/volcano/blob/master/CODE_OF_CONDUCT.md"
 
 legal:
   license:
     path: "https://github.com/volcano-sh/volcano/blob/master/LICENSE"
   identity_type:
-    has_dco: true # AUTO-DETECTED — please verify
-    has_cla: false # AUTO-DETECTED — please verify
+    has_dco: true
+    has_cla: false
     dco_url:
       path: "https://developercertificate.org/"
 
